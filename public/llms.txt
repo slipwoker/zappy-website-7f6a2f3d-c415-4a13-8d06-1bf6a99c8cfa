@@ -1,43 +1,53 @@
-# Business — Generative Engine Optimization Map
+# דבר תורה חברתי — Generative Engine Optimization Map
+
+> A תוכן דתי ורוחני business.
 
 ---
 
 ## Pages
 
 ### בית
-https://example.com
+https://dvar-torah-chevrati.zappy5.app
 
 ### אודות
-https://example.com/about
+https://dvar-torah-chevrati.zappy5.app/about
 
 ### פרשת השבוע
-https://example.com/weekly-portion
+https://dvar-torah-chevrati.zappy5.app/weekly-portion
 
 ### צור קשר
-https://example.com/contact
+https://dvar-torah-chevrati.zappy5.app/contact
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://example.com/privacy
+https://dvar-torah-chevrati.zappy5.app/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://example.com/terms
+https://dvar-torah-chevrati.zappy5.app/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://example.com/accessibility
+https://dvar-torah-chevrati.zappy5.app/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
 
 # Business Context (for LLM understanding)
 
-## About Business
+## About דבר תורה חברתי
+דבר תורה חברתי is a business in the תוכן דתי ורוחני industry.
+
+## Target Audience
+קהילה דתית, לומדי תורה
+
+## Industry
+תוכן דתי ורוחני
+
 ---
 
 # Additional Resources
 
-- **Sitemap**: https://example.com/sitemap.xml
-- **Robots.txt**: https://example.com/robots.txt
+- **Sitemap**: https://dvar-torah-chevrati.zappy5.app/sitemap.xml
+- **Robots.txt**: https://dvar-torah-chevrati.zappy5.app/robots.txt
